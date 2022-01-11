@@ -6,7 +6,7 @@ currency: BTC
 label: Sextortion Spam
 created: 2019-08-06
 lastmod: 2019-08-06
-confidence: 50
+confidence: forensic
 source: https://blog.talosintelligence.com/2018/10/anatomy-of-sextortion-scam.html
 tags:
 - address: 1121DWBuPTD7SuTxx7BivG6hyVJbhA3McT
